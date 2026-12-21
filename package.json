@@ -27,7 +27,7 @@
     "babel-jest": "30.5.0",
     "jest": "30.5.0",
     "ts-node": "10.9.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "amqplib": "2.4.4",
